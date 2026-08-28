@@ -1,0 +1,10 @@
+{
+  "config": {
+    "default": true,
+    // Allow long lines: prose/marketing copy in the profile is not wrapped.
+    "MD013": false,
+    // The profile README intentionally has a single top-level H1.
+    "MD041": true
+  },
+  "globs": ["profile/**/*.md"]
+}

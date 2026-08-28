@@ -1,0 +1,11 @@
+{
+  "name": "10102-io profile",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "profile-preview",
+      "command": "npm run preview"
+    }
+  ],
+  "ports": [4173]
+}
